@@ -1,0 +1,469 @@
+*{
+      margin: 0;
+      padding: 0;
+}
+
+body{
+    background: #f4efe8;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f4efe8;
+    padding: 0 2em;
+    border-bottom: 1px solid #8a7359;
+    overflow: hidden;
+}
+    
+nav img{
+    width: 20%;
+    float: left;
+    margin: 10px 13px;
+}
+
+nav li{
+    display: inline-block;
+    width: 99px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+a{
+    color: #957c5f;
+    text-decoration: none;
+    display: block;
+
+    /* smooth transition */
+    -webkit-transition: all 0.5s ease;
+    -moz-transition: all 0.5s ease;
+    -o-transition: all 0.5s ease;
+    -ms-transition: all 0.5s ease;
+    transition: all 0.5s ease;
+}
+
+a:hover{
+    color: #655341;
+    transform: translateY(-3px);
+}
+
+.container{
+    width: 100%;
+}
+
+.banner{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    object-position: bottom;
+}
+
+aside{
+    float: right;
+    width: 30%;
+    color: #655341;
+}
+
+aside h1{
+    font-size: 1.5em;
+}
+
+aside p{
+    font-size: 1.2em;
+}
+
+aside section{
+    box-shadow: 2px 3px 7px #fbf7ee;
+    padding: 10px;
+    margin: 0 30px 30px 0;
+}
+
+.events{
+    width: 100%;
+    margin-top: 15px;
+}
+
+section{
+    margin-right: 10px;
+}
+
+footer{
+    float: left;
+    width: 50%;
+    color: #655341;
+    font-size: small;
+    margin-top: 20px;
+    margin-left: 19px;
+}
+
+footer h2{
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+footer p{
+    font-size: 1.3em;
+}
+
+.map{
+    width: 90%;
+    margin-top: 20px;
+}
+
+p{
+    margin-bottom: 1em;
+}
+
+.slideshow{
+    float: left;
+    padding-top: 20px;
+    width: 65%;
+}
+
+.slideshow,
+aside{
+    box-sizing: border-box;
+}
+
+.cycle-slideshow img{
+    width: 100%;
+    display: block;
+}
+
+/* media queries */
+@media screen and (min-width: 200px) and (max-width: 700px){
+    nav {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        font-size: 1.3em;
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    nav img{
+        width: 60%;
+        margin-bottom: 15px;
+    }
+
+    nav ul{
+        width: 100%;
+        padding: 0;
+    }
+
+    nav li{
+        background-color: #ecddc6;
+        border-radius: 1em;
+        list-style-type: none;
+        width: 100%;
+        margin: 10px 0;
+        display: block;
+        text-align: center;
+    }
+
+    nav a{
+        padding: 10px;
+    }
+
+    .slideshow, aside, footer{
+    float: none;
+    width: 100%;
+}
+}
+
+@media screen and (min-width: 701px) and (max-width: 1024px){
+    nav{
+        background-color: #f6efe5;
+        margin: 0;
+        padding: 15px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        font-size: 1.3em;
+    }
+
+    nav img{
+        width: 30%;
+        margin-bottom: 15px;
+    }
+
+    nav ul{
+        margin: 0;
+        padding: 0;
+    }
+
+    nav li{
+        width: auto;
+        margin-left: 20px;
+        display: inline;
+    }
+
+    nav a{
+        display: inline-block;
+        padding: 1em;
+        text-decoration: none;
+    }
+
+    .slideshow, aside, footer{
+    float: none;
+    width: 100%;
+}
+}
+
+@media screen and (min-width: 1025px){
+    nav{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 2em;
+        font-size: 1.25em;
+    }
+
+    nav img{
+        width: 12%;
+        margin: 10px 13px;
+    }
+
+    nav li{
+        display: inline-block;
+        width: 99px;
+        margin-left: 40px;
+    }
+}
+
+/* menu page */
+.menu-page{
+    background-color: #f3e5d08d;
+}
+
+.menu-page h1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 1.6em;
+    padding-top: 20px;
+    color:#554637;
+    font-weight: bolder;
+    padding-left: 10px;
+}
+
+.menu-page header{
+    width: 100%;
+}
+
+.menu-page{
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 20px;
+    gap: 30px;
+}
+
+.menu-page aside{
+    float: none;
+    width: 250px;
+    min-height: 500px;
+    background-color: #ecddc6;
+    padding: 20px;
+    color: #655341;
+}
+
+.menu-page aside section{
+    box-shadow: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-page aside ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-page aside li{
+    margin: 10px 0;
+}
+
+.menu-page aside a{
+    color:#655341; 
+    text-decoration: none;
+    font-size: 1.3em;
+}
+
+.menu-page .category{
+    margin-top: 25px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #8a7359;
+}
+
+.menu-page .category a{
+    font-weight: bold;
+    font-style: italic;
+    font-size: 1.5em;
+    color: #655341;
+}
+
+.menu-images img{
+    width: 200%;
+    display: block;
+     margin-bottom: 30px;
+}
+
+/* events page */
+.events-page h1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 1.6em;
+    padding-top: 20px;
+    color:#554637;
+    font-weight: bolder;
+    padding-bottom: 20px;
+    padding-left: 40px;
+}
+
+.events-page .events-cal{
+    padding: 30px;
+    text-align: center;
+    color:#554637; 
+    font-size: 1.3em;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.events-page .events-cal img{
+    width: 45%;
+    max-width: 700px;
+    height: auto;
+}
+
+.events-page .event{
+    background-color: #f8e7ce;
+    padding: 40px;
+    color: #554637;
+    border: 0.3px solid #957c5f;
+}
+
+.events-page .event h2{
+    margin-bottom: 30px;
+    text-decoration: underline;
+}
+
+.events-page .event-list{
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.events-page .event{
+    flex: 1;
+    margin-left: 20px;
+}
+
+.events-page .event .events-img{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    padding: 0;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.events-page .event p{
+    line-height: 1.5em;
+    font-weight: bold;
+    padding-left: 10px;
+}
+
+.events-page h3{
+    padding-bottom: 20px;
+    text-decoration: underline;
+}
+
+
+/* about page */
+.about-page h1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 1.6em;
+    padding-top: 20px;
+    color:#554637;
+    font-weight: bolder;
+    padding-bottom: 20px;
+    padding-left: 20px;
+}
+
+.about-page .purpose, .about-page .story{
+    padding: 40px;
+}
+
+.about-page .text{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.about-page .purpose{
+    background-color: #ecddc6;
+}
+
+.about-page .story{
+    background-color: #957c5f;
+}
+
+.about-page .text img{
+    width: 300px;
+    height: 390px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.about-page p{
+    flex: 2;
+    line-height: 2;
+    color: #554637;
+    font-size: 1.25em;
+}
+
+.about-page h2{
+    margin-bottom: 20px;
+}
+
+/* contact page */
+.contact-page h1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 1.6em;
+    padding-top: 20px;
+    color:#554637;
+    font-weight: bolder;
+    padding-bottom: 20px;
+    padding-left: 20px;
+}
+
+.contact-page .collab{
+    padding: 40px;
+    color: #554637;
+    background-color: #ecddc6;
+    padding: 50px 60px;
+    border: 1px solid #8a7359;
+}
+
+.contact-page .staff{
+    padding: 40px;
+    color: #554637;
+    background-color: #e9d7bd;
+    padding: 50px 60px;
+    border: 1px solid #8a7359;
+}
+
+.contact-page h2{
+    padding-bottom: 20px;
+    text-decoration: underline;
+}
+
+.contact-page .collab p, .contact-page .staff p{
+    line-height: 1.6em;
+    font-weight: bold;
+}
+
+.contact-page .underline{
+    text-decoration: underline;
+    color: #6a5948;
+}
+
